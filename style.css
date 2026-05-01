@@ -1,0 +1,13 @@
+.meuazul {
+    background-color: #36517a !important; /* Ajuste o código hexadecimal conforme sua preferência */
+    color: #b0b9c2 !important;           /* Cor cinza claro para o texto */
+}
+
+.meuverde {
+    background-color: #10251b8e !important; /* Ajuste o código hexadecimal conforme sua preferência */
+    color: #b0b9c2 !important;           /* Cor cinza claro para o texto */
+}
+
+.text-gray {
+    color: #cccccc !important;           /* O seu cinza escolhido */
+}
